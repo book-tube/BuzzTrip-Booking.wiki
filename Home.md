@@ -27,8 +27,8 @@ Hier findest du eine vollständige Dokumentation mit Planung, Mockups, API-Desig
 
 | Name         | Rolle            |
 |--------------|------------------|
-| Erë-blin     | Frontend & Planung |
-| Matteo       | Backend & API     |
+| Erë-blin     | Backend & API |
+| Matteo       |  Frontend & Planung|
 
 ---
 
