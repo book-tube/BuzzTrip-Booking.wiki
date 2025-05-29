@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/2aa8bf09-ec7d-4ee6-aa6e-4921df6c84db)
+
 # 🎨 Mockups & Design – BuzzTrip Booking
 
 Diese Seite zeigt die visuelle Gestaltung der App BuzzTrip Booking anhand von Mockups. Die Oberfläche ist modern, klar strukturiert und benutzerfreundlich.
