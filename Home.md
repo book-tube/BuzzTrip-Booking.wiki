@@ -14,7 +14,7 @@ Hier findest du eine vollständige Dokumentation mit Planung, Mockups, API-Desig
 
 ## 📚 Inhaltsverzeichnis
 
-- [⚡ Projektidee](./Projektidee BuzzTrip-Booking)
+- [⚡ Projektidee](./Projektidee - BuzzTrip Booking)
 - [🎨 Mockups & Design](./Mockups-und-Design)
 - [🛠️ API-Dokumentation](./API-Dokumentation)
 - [📆 Zeitplan & Aufgabenverteilung](./Planung)
