@@ -1,9 +1,9 @@
-Welcome to the BizTrip-Booking wiki!
+Welcome to the BuzzTrip-Booking wiki!
 
 # ⚡️ Projektidee – BuzzTrip Booking
 
 ## 🌍 Ziel der App
-**BizTrip Booking** ist eine moderne Fullstack-Webapplikation, bei der sich Benutzer registrieren und anmelden können, um Business-Trips zu buchen und imaginär zu bezahlen. Sie kombiniert ein React-Frontend mit einem Spring Boot-Backend.
+**BuzzTrip Booking** ist eine moderne Fullstack-Webapplikation, bei der sich Benutzer registrieren und anmelden können, um Business-Trips zu buchen und imaginär zu bezahlen. Sie kombiniert ein React-Frontend mit einem Spring Boot-Backend.
 
 ---
 
