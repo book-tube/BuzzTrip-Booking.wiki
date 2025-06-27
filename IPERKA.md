@@ -24,7 +24,7 @@
 <p data-start="1066" data-end="1110">Budget: Keine realen Kosten (Schulprojekt)</p>
 </li>
 <li data-start="1111" data-end="1180">
-<p data-start="1113" data-end="1180">Ressourcen: Laptops, Github, ChatGPT, Coaching durch Lehrpersonen</p>
+<p data-start="1113" data-end="1180">Ressourcen: Laptops, Github, ChatGPT, Coaching durch Lehrpersonen und Berufsbildner / Coaches</p>
 </li>
 <li data-start="1181" data-end="1265">
 <p data-start="1183" data-end="1265">Abgabe: Projekt inkl. Präsentation, Infografik und Projektjournal bis 30.06.2025</p>
