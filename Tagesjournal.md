@@ -70,7 +70,7 @@ Matteo hat mit Erë-blin Github besprochen und es wurde schnell verständlich un
 
 
 
-## Was haben wir heute gelernt oder mitgenommen?
+## 📚 Was haben wir heute gelernt oder mitgenommen?
 
 Es wurde uns klar wie wichtig es ist schnell und effizient mit dem Team umzugehen. Wir wussten wie wir vorgehen sollten und was wir als ersten tun mussten. Als einer im zweier-Team ein Problem hatte, wurde schnell geholfen und nach vorne geschaut. Das ist die Bedeutung von Team-Geist und den Willen ein gutes Resultat zu erzielen.
 
@@ -79,6 +79,6 @@ Es wurde uns klar wie wichtig es ist schnell und effizient mit dem Team umzugehe
 
 
 
-## Was ist unser Plan für nächstes Mal?
+## 🔜 Was ist unser Plan für nächstes Mal?
 
 Unser Plan für den nächsten Arbeitstag ist es, die Aufgabenverteilung im Team zu klären, also festzulegen, wer welche technischen oder konzeptionellen Bereiche übernimmt. Außerdem möchten wir erste Designideen digital umsetzen, beispielsweise in Figma oder als Mockup, um ein klareres Bild der Benutzeroberfläche zu erhalten. Ein weiterer wichtiger Schritt ist der Beginn mit dem ERD, um die Datenbankstruktur zu planen. Zusätzlich wollen wir die Wiki-Struktur weiter ausbauen und insbesondere an der IPERKA-Dokumentation weiterarbeiten.
