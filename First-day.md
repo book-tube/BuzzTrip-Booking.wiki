@@ -30,24 +30,7 @@ Der technische Start war entscheidend, um eine saubere Grundlage für die Zusamm
 
 ---
 
-## 💡 3. Projektidee: Was ist BuzzTrip?
-
-Unsere Kernidee ist eine Fullstack-Webapplikation, die es Nutzer:innen ermöglicht, Flüge zu buchen, dabei jedoch einen modernen, smarten und nutzerfreundlichen Ansatz verfolgt.
-
-### 🔍 Kernfunktionen (MVP):
-- Suche und Buchung von Flügen
-- Anzeige von Flugdetails
-- Buchungsübersicht
-
-### 🎯 Optionale Features (Stretch Goals):
-- 🔐 Login mit Google (OAuth 2.0)
-- 💳 Imaginäre Zahlungsfunktion (nur UI)
-- 📧 Bestätigung per E-Mail (mock)
-- 📱 Responsive UI für Mobile/Desktop
-
----
-
-## 📘 4. Wiki & Projektdokumentation
+## 📘 3. Wiki & Projektdokumentation
 
 Um unsere Arbeit transparent und professionell zu dokumentieren, haben wir mit dem GitHub-Wiki begonnen.
 
@@ -62,7 +45,7 @@ Dadurch sammeln wir von Anfang an alle Infos zentral an einem Ort – ein gutes 
 
 ---
 
-## 🎨 5. Designphase: Erste Mockups & Frontend-Überlegungen
+## 🎨 4. Designphase: Erste Mockups & Frontend-Überlegungen
 
 Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste Designs und UI-Ideen besprochen und visuell festgehalten. Tools wie **Figma** oder **Whimsical** wurden genutzt, um schnell Entwürfe zu skizzieren.
 
@@ -77,7 +60,7 @@ Dies hilft uns, ein gemeinsames Bild der App zu entwickeln, bevor wir mit dem Co
 
 ---
 
-## 🧠 6. Reflexion des Tages
+## 🧠 5. Reflexion des Tages
 
 Der heutige Tag war sehr produktiv und wichtig für die Grundlagen unseres Projekts. Wir haben:
 
