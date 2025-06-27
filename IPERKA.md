@@ -6,13 +6,13 @@
 
 ### Projektauftrag
 
-Im Rahmen des Moduls **431 – Web-Projekt** wurde uns der Auftrag erteilt, eine moderne Fullstack-Webapplikation mit dem Namen *BuzzTrip Booking* zur Buchung von Business-Trips zu entwickeln. Der Auftraggeber ist die Abteilung Informatik der Berufsfachschule, vertreten durch die Fachlehrperson Herr Muster. Ziel ist eine praxisnahe Applikation, die eine vollständige Buchungskette abbildet.
+Im Rahmen des Moduls **431 – Web-Projekt** wurde uns der Auftrag erteilt, eine moderne Fullstack-Webapplikation mit dem Namen *BuzzTrip Booking* zur Buchung von Business-Trips zu entwickeln. Der Auftraggeber ist die Abteilung Informatik der Berufsfachschule, vertreten durch die Fachlehrperson Herr Cavouti. Ziel ist eine praxisnahe Applikation, die eine vollständige Buchungskette abbildet.
 
 ---
 
 ### Projektziele (SMART)
 
-> *Bis spätestens 30.06.2025 soll eine funktionsfähige, responsive Webapplikation entstehen, mit der Business-Flüge gesucht, gebucht, Sitzplätze ausgewählt und der Zahlungsstatus (fiktiv) verwaltet werden können.*
+> *Bis spätestens 26.06.2025 soll eine funktionsfähige, responsive Webapplikation entstehen, mit der Business-Flüge gesucht, gebucht, Sitzplätze ausgewählt und der Zahlungsstatus (fiktiv) verwaltet werden können.*
 
 ---
 
