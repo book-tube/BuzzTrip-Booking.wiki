@@ -1,15 +1,13 @@
 # 🗓️ Tagesdokumentation – Tag 1 bei BuzzTrip  
-📍 *Kick-off, Teambildung, Planung & erste technische Schritte*
-
----
+📍 Kick-off, Teambildung, Planung & erste technische Schritte
 
 ## 👥 1. Gruppenfindung & erste Ideensammlung
 
-Heute starteten wir offiziell ins Projekt **BuzzTrip**. Zu Beginn haben wir unsere Gruppen gebildet und uns sofort zusammengesetzt, um erste Projektideen zu diskutieren. Dabei entstanden viele spannende Vorschläge, aus denen sich schnell die Grundidee herauskristallisierte:
+Heute starteten wir offiziell ins Projekt BuzzTrip. Zu Beginn haben wir unsere Gruppen gebildet und uns sofort zusammengesetzt, um erste Projektideen zu diskutieren. Dabei entstanden viele spannende Vorschläge, aus denen sich die Grundidee herauskristallisierte:
 
-> 🧳 **BuzzTrip – eine moderne Webplattform zum Buchen von Flügen für Business-Trips**, inkl. optionaler Features wie Login & Bezahlung.
+**🧳 BuzzTrip** – eine moderne Webplattform zum Buchen von Flügen für Business-Trips, inkl. optionaler Features wie Login & Bezahlung.
 
-**Diskutierte Leitfragen:**
+**Diskutierte Punkte:**
 - Was ist die Hauptfunktion unserer App?
 - Welche Zielgruppe sprechen wir an?
 - Welche Features sind realistisch, welche optional?
@@ -21,31 +19,31 @@ Diese offene Diskussionsrunde war wichtig, um alle Teammitglieder auf denselben 
 
 ## 💻 2. Technischer Start – GitHub & Projektsetup
 
-Im zweiten Schritt ging es an die technische Grundlage des Projekts:
+Im zweiten Schritt ging es an die technische Basis:
 
-- 🧱 GitHub-Repository wurde erstellt (öffentlich zugänglich)  
-- 🔄 Erste Initial-Commits wurden gemacht (z. B. `.gitignore`, Projektstruktur, `README.md`)  
-- ✅ Alle Mitglieder wurden ins Repository eingeladen  
-- 🗂️ Gemeinsame Ordnerstruktur und erste Konventionen wurden besprochen
+- 🧱 GitHub-Repository wurde erstellt (öffentlich zugänglich).
+- 🔄 Erste Initial-Commits wurden gemacht – z. B. `.gitignore`, Projektstruktur, `README.md`.
+- ✅ Alle Mitglieder wurden ins Repository eingeladen.
+- 🗂️ Gemeinsame Ordnerstruktur und erste Konventionen wurden besprochen.
 
-Der technische Start war entscheidend, um eine saubere Grundlage für die weitere Zusammenarbeit im Team zu legen.
+Der technische Start war entscheidend, um eine saubere Grundlage für die Zusammenarbeit im Team zu legen.
 
 ---
 
 ## 💡 3. Projektidee: Was ist BuzzTrip?
 
-Unsere Kernidee ist es, eine **moderne Fullstack-Webapplikation** zu entwickeln, die Nutzer:innen das einfache und effiziente Buchen von Flügen ermöglicht – mit einem benutzerfreundlichen und responsiven Design.
+Unsere Kernidee ist eine Fullstack-Webapplikation, die es Nutzer:innen ermöglicht, Flüge zu buchen, dabei jedoch einen modernen, smarten und nutzerfreundlichen Ansatz verfolgt.
 
-### 🔍 Kernfunktionen (MVP)
-- Suche und Buchung von Flügen  
-- Anzeige von Flugdetails  
-- Buchungsübersicht  
+### 🔍 Kernfunktionen (MVP):
+- Suche und Buchung von Flügen
+- Anzeige von Flugdetails
+- Buchungsübersicht
 
-### 🎯 Optionale Features (Stretch Goals)
-- 🔐 Login mit Google (OAuth 2.0)  
-- 💳 Imaginäre Zahlungsfunktion (nur UI)  
-- 📧 Bestätigung per E-Mail (Mock)  
-- 📱 Responsive UI für Mobile/Desktop  
+### 🎯 Optionale Features (Stretch Goals):
+- 🔐 Login mit Google (OAuth 2.0)
+- 💳 Imaginäre Zahlungsfunktion (nur UI)
+- 📧 Bestätigung per E-Mail (mock)
+- 📱 Responsive UI für Mobile/Desktop
 
 ---
 
@@ -53,29 +51,29 @@ Unsere Kernidee ist es, eine **moderne Fullstack-Webapplikation** zu entwickeln,
 
 Um unsere Arbeit transparent und professionell zu dokumentieren, haben wir mit dem GitHub-Wiki begonnen.
 
-**Bisherige Inhalte:**
-- Projektbeschreibung (Was ist BuzzTrip?)  
-- Zielgruppe und Use Cases  
-- Geplante Technologien (z. B. Spring Boot, React, PostgreSQL)  
-- Erste Überlegungen zu Rollen (Frontend/Backend-Aufteilung)  
-- Projektziele und Vision  
+### 📄 Inhalte im Wiki bisher:
+- Projektbeschreibung (Was ist BuzzTrip?)
+- Zielgruppe und Use Cases
+- Geplante Technologien (z. B. Spring Boot, React, PostgreSQL)
+- Erste Überlegungen zu Rollen (Frontend/Backend-Aufteilung)
+- Ziele und Vision
 
-Durch diese Dokumentation sammeln wir von Anfang an alle Informationen zentral – ein guter Start für ein strukturiertes Projekt.
+Dadurch sammeln wir von Anfang an alle Infos zentral an einem Ort – ein gutes Gefühl, von Anfang an strukturiert zu arbeiten!
 
 ---
 
 ## 🎨 5. Designphase: Erste Mockups & Frontend-Überlegungen
 
-Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste **Designs und UI-Ideen** besprochen und visuell skizziert – z. B. mit **Figma** und **Whimsical**.
+Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste Designs und UI-Ideen besprochen und visuell festgehalten. Tools wie **Figma** oder **Whimsical** wurden genutzt, um schnell Entwürfe zu skizzieren.
 
 ### 📌 Erste Designüberlegungen:
-- Landing Page mit Flug-Suchfunktion  
-- Buchungsseite mit Übersicht  
-- Login-/Register-Bereich  
-- Klarer, moderner Stil  
-- Benutzerfreundliche Navigation  
+- Landing Page mit Flug-Suchfunktion
+- Buchungsseite mit Übersicht
+- Login/Register-Bereich
+- Klarer, moderner Stil
+- Benutzerfreundliche Navigation
 
-Die ersten Skizzen halfen uns, ein gemeinsames Bild der Anwendung zu bekommen – bevor wir mit der tatsächlichen Umsetzung starten.
+Dies hilft uns, ein gemeinsames Bild der App zu entwickeln, bevor wir mit dem Coden starten.
 
 ---
 
@@ -83,9 +81,7 @@ Die ersten Skizzen halfen uns, ein gemeinsames Bild der Anwendung zu bekommen �
 
 Der heutige Tag war sehr produktiv und wichtig für die Grundlagen unseres Projekts. Wir haben:
 
-- ✅ Unsere Gruppe gebildet  
-- ✅ Uns auf eine Projektidee geeinigt  
-- ✅ Die technische Infrastruktur geschaffen  
-- ✅ Erste Designentwürfe und Wiki-Inhalte erstellt
-
-Wir sind motiviert und haben ein stabiles Fundament gelegt, um in den kommenden Tagen effizient weiterzuarbeiten.
+✅ Unsere Gruppe gebildet  
+✅ Uns auf eine Projektidee geeinigt  
+✅ Technische Voraussetzungen geschaffen  
+✅ Erste Entwürfe und Dokumentation erstellt
