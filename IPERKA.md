@@ -486,6 +486,96 @@ Wir haben das Projekt in mehrere Etappen realisiert, angelehnt an IPERKA und erg
 
 ---
 
+# ✅ K – Kontrollieren
+
+## Kontrollpunkte
+
+Wir haben das Projekt an folgenden definierten Punkten überprüft:
+
+- **Mockups** (Figma) mit finalem Frontend abgeglichen  
+  → Positionen, Farben, Schriften konsistent  
+- **ERD** mit Firestore-Modell verglichen  
+  → Relationen wurden sinnvoll im Firebase-Dokumentmodell nachgebildet  
+- **User Stories**  
+  - Flugsuche → umgesetzt  
+  - Buchung → umgesetzt  
+  - Sitzplatzauswahl → umgesetzt  
+  - Zahlungssimulation → umgesetzt  
+  - Bestätigung → umgesetzt  
+- **Responsives Verhalten**  
+  - überprüft mit Chrome Dev Tools  
+  - Darstellung für Desktop und Mobil  
+- **Testbuchungen**  
+  - mindestens 5 fiktive Buchungen erfolgreich getestet  
+- **Versionskontrolle**  
+  - Branches geprüft  
+  - Merge-Konflikte sauber behoben  
+  - Commits nachvollziehbar, z.B.:  
+    - `feat: integrate Firebase authentication`  
+    - `Zwischenspeicherung vor Rebase`  
+    - `pls work`  
+- **Quellcode**  
+  - nachvollziehbare Struktur  
+  - Kommentare vorhanden  
+  - keine sicherheitsrelevanten Schwachstellen bei Dummy-Daten
+
+---
+
+## Abweichungen
+
+- das ursprünglich geplante Spring Boot Backend konnte wegen Gradle-Problemen nicht lauffähig gemacht werden  
+- Firebase wurde daher als Fallback-Lösung genutzt  
+- keine echte Kreditkarten-Zahlungsabwicklung → nur Simulation
+
+---
+
+## Feedback
+
+- **Lehrpersonen und Coaches**  
+  - positiv über die Eigeninitiative beim Umstieg auf Firebase  
+  - Design als professionell und nutzerfreundlich beurteilt  
+- **Selbst-Feedback**  
+  - sehr gutes Teamwork  
+  - schnelle Problemlösungen durch agile Kommunikation
+
+---
+
+## Tests im Detail
+
+| Testfall                            | Ergebnis        |
+|-------------------------------------|-----------------|
+| Login mit Firebase                  | erfolgreich     |
+| Registrierung neuer User            | erfolgreich     |
+| Buchung eines Hin- und Rückflugs    | erfolgreich     |
+| Sitzplatzauswahl                    | erfolgreich     |
+| Zahlungssimulation                  | erfolgreich     |
+| Datenabruf (Bookings Overview)      | erfolgreich     |
+| Responsives Layout auf Mobil        | erfolgreich     |
+
+---
+
+## Lessons Learned im Kontrollieren
+
+- Frontend und Backend müssen **frühzeitig** integriert werden  
+- Tests sollten nach jedem Feature-Merge erfolgen  
+- bei komplexen Setups (Spring Boot) sofort Build-Probleme abfangen  
+- sauber dokumentierte Branches helfen bei späteren Kontrollen  
+- besseres Monitoring für Versionen von Java/Gradle notwendig
+
+---
+
+## Abschlusskontrolle
+
+✅ alle User Stories wurden funktional abgebildet  
+✅ Sitzplatzauswahl, Buchung, Zahlungssimulation getestet  
+✅ UI entspricht dem Figma-Prototyp  
+✅ Endpräsentation vorbereitet  
+✅ IPERKA-Dokumentation vollständig
+
+---
+
+
+
 
 
 
