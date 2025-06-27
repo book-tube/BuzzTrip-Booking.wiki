@@ -294,4 +294,76 @@ Wir orientieren uns an IPERKA und ergänzen agile Elemente:
 
 ---
 
+# 🚀 E – Entscheiden
+
+## Architekturentscheidung
+
+Wir haben uns für folgenden Technologiestack entschieden:
+
+- **Frontend**: React  
+  - moderne komponentenbasierte Architektur  
+  - schnelle Entwicklung  
+  - viele Open-Source-Libraries verfügbar
+
+- **Backend**: Spring Boot  
+  - stabiler, bewährter Java-Stack  
+  - RESTful API  
+  - einfache Integration von Security (JWT)
+
+- **Datenbank**: MySQL  
+  - weit verbreitet  
+  - leicht erweiterbar  
+  - gute Unterstützung durch Spring Data JPA
+
+- **Versionierung**: Github  
+  - einfache Kollaboration  
+  - Branches für Features und Fixes  
+  - transparente Historie
+
+- **Mockups**: Figma  
+  - schnelle Entwürfe  
+  - gemeinsames Review möglich
+
+- **ERD**: Draw.io  
+  - visuelle Modellierung  
+  - leicht änderbar
+
+---
+
+## Warum diese Architektur?
+
+✅ React bietet eine schnelle, reaktionsfähige Oberfläche für eine angenehme User Experience  
+✅ Spring Boot stellt eine saubere Trennung zwischen Backend und Frontend sicher  
+✅ MySQL ist als relationale Datenbank gut geeignet für Buchungsprozesse  
+✅ Figma und Draw.io ermöglichen eine enge Zusammenarbeit im Design  
+✅ Github erlaubt klare Zusammenarbeit und Versionskontrolle
+
+---
+
+## Entscheidungsfindung im Team
+
+- Architektur wurde gemeinsam im Kickoff-Meeting festgelegt
+- Matteo bringt Erfahrung im Frontend mit (React)
+- Erë-blin bringt Erfahrung im Backend mit (Spring Boot)
+- Bei Konflikten wird gemeinsam entschieden, im Zweifel die Lehrperson einbezogen
+
+---
+
+## Alternativen geprüft
+
+- **Vue.js** statt React → verworfen, weniger bekannt im Team  
+- **Node.js** statt Spring Boot → verworfen, weniger Enterprise-fähig  
+- **MongoDB** statt MySQL → verworfen, keine komplexen NoSQL-Abfragen notwendig
+
+---
+
+## Vorgehensmodell
+
+Wir orientieren uns an **IPERKA**, ergänzen aber agile Elemente:
+
+- kurze Feedback-Zyklen (wöchentlich)
+- schnelle Tests von Teilfunktionen
+- enge Kommunikation per Discord
+
+
 
