@@ -116,12 +116,20 @@ Anfangs wollten wir zeiteffizient arbeiten, sodass wir wenig Zeit verlieren, ind
 
 Unsere Designs auf Blatt Papier:
 
-[Bild.png]
-[Bild.png]
-[Bild.png]
+![image](https://github.com/user-attachments/assets/ec5ddd46-b29f-4554-9deb-c4422b0963ec)
+![image](https://github.com/user-attachments/assets/6fecca49-9ba9-4637-9b56-65b2ee0fa444)
+![image](https://github.com/user-attachments/assets/274019a6-d041-4a0b-8890-8d8a223f48b0)
+![image](https://github.com/user-attachments/assets/ef8de5e2-578a-4dd1-9b14-ddc083997105)
+![image](https://github.com/user-attachments/assets/3d98c358-7526-4c0a-b923-0f21d0f50919)
+![image](https://github.com/user-attachments/assets/22889aaa-67d5-4b8f-b490-4c5fc4a77402)
+![image](https://github.com/user-attachments/assets/f5494b36-5cd7-4295-9845-072869bd2fe2)
+![image](https://github.com/user-attachments/assets/d87ae85e-5a6d-44d5-8fd3-d50d107f3640)
+
 
 
 Unsere Designs von ERD:
+![image](https://github.com/user-attachments/assets/fd8ee39a-73e9-4ff0-b296-dd2ae131ac31)
+![image](https://github.com/user-attachments/assets/e8e07121-0763-46d8-8c13-e664eed2fe3e)
 
 ![image](https://github.com/user-attachments/assets/dc84fbbe-5b4b-4ddf-bb21-2a7bf2432f44)
 
