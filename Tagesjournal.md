@@ -1,70 +1,47 @@
-# 🗓️ Tagesdokumentation – Tag 1 bei BuzzTrip  
+Unsere Tagesjournale (4 Tage)
+
+
+Wie wir unsere Tagesjournale planen:
+
+Wir haben uns geeinigt, dass wir diese Fragen jeden Tag zusammen beantworten.
+
+- kurze Einleitung
+- Was war unser Ziel für heute?
+- Was haben wir konkret gemacht?
+- Welche Probleme oder Herausforderungen sind aufgetreten?
+- Wie haben wir das Problem gelöst?
+- Was haben wir heute gelernt oder mitgenommen?
+- Was ist unser Plan für nächstes Mal?
+
+---
+
+
+# 🗓️ Tagesdokumentation – 30.05.25  
 📍 Kick-off, Teambildung, Planung & erste technische Schritte
+
 
 ## 👥 1. Gruppenfindung & erste Ideensammlung
 
-Heute starteten wir offiziell ins Projekt BuzzTrip. Zu Beginn haben wir unsere Gruppen gebildet und uns sofort zusammengesetzt, um erste Projektideen zu diskutieren. Dabei entstanden viele spannende Vorschläge, aus denen sich die Grundidee herauskristallisierte:
-
-**🧳 BuzzTrip** – eine moderne Webplattform zum Buchen von Flügen für Business-Trips, inkl. optionaler Features wie Login & Bezahlung.
-
-**Diskutierte Punkte:**
-- Was ist die Hauptfunktion unserer App?
-- Welche Zielgruppe sprechen wir an?
-- Welche Features sind realistisch, welche optional?
-- Welche Technologien möchten wir verwenden?
-
-Diese offene Diskussionsrunde war wichtig, um alle Teammitglieder auf denselben Stand zu bringen und erste kreative Impulse zu sammeln. Die Teamarbeit lief direkt gut an – wir konnten uns schnell auf zentrale Ideen einigen.
+Wir haben heute mit der Gruppenfindung angefangen und wir haben uns entschieden, dass ich das Projekt mit Matteo mache. Wir sind hoch motiviert ein sehr gutes Resultat zu erzielen und eine spezielle Seite zu erstellen. Wir haben uns überlegt wie und was wir genau machen und haben die Idee Business-Trips besprochen.
 
 ---
 
-## 💻 2. Technischer Start – GitHub & Projektsetup
+## Was war unser Ziel für heute?
 
-Im zweiten Schritt ging es an die technische Basis:
+- Verständigung mit dem Partner
+- Github-Repository erstellen 
+- Ersten Pages in Wiki erstellen (Idee, Geplante Use-Cases, ...)
 
-- 🧱 GitHub-Repository wurde erstellt (öffentlich zugänglich).
-- 🔄 Erste Initial-Commits wurden gemacht – z. B. `.gitignore`, Projektstruktur, `README.md`.
-- ✅ Alle Mitglieder wurden ins Repository eingeladen.
-- 🗂️ Gemeinsame Ordnerstruktur und erste Konventionen wurden besprochen.
 
-Der technische Start war entscheidend, um eine saubere Grundlage für die Zusammenarbeit im Team zu legen.
 
----
+## Was haben wir konkret gemacht?
 
-## 📘 3. Wiki & Projektdokumentation
+Wir haben miteinander besprochen was wir genau machen und wie wir genau vorgehen wollen. Wir haben die Idee Business-Trips mit den ersten Seiten besprochen und miteinander auf Blatt Papier gezeichnet. Das Repo wurde erfolgreich und schnell erstellt, sodass alle Teammitglieder eingeladen wurden. Im Wiki konnten wir einen guten Fortschritt sammeln und die Idee "Buzztrip" beschreiben 
 
-Um unsere Arbeit transparent und professionell zu dokumentieren, haben wir mit dem GitHub-Wiki begonnen.
 
-### 📄 Inhalte im Wiki bisher:
-- Projektbeschreibung (Was ist BuzzTrip?)
-- Zielgruppe und Use Cases
-- Geplante Technologien (z. B. Spring Boot, React, PostgreSQL)
-- Erste Überlegungen zu Rollen (Frontend/Backend-Aufteilung)
-- Ziele und Vision
 
-Dadurch sammeln wir von Anfang an alle Infos zentral an einem Ort – ein gutes Gefühl, von Anfang an strukturiert zu arbeiten!
 
----
 
-## 🎨 4. Designphase: Erste Mockups & Frontend-Überlegungen
 
-Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste Designs und UI-Ideen besprochen und visuell festgehalten. Tools wie **Figma** wurden genutzt, um schnell Entwürfe zu skizzieren.
 
-### 📌 Erste Designüberlegungen:
-- Landing Page mit Flug-Suchfunktion
-- Buchungsseite mit Übersicht
-- Login/Register-Bereich
-- Klarer, moderner Stil
-- Benutzerfreundliche Navigation
 
-Dies hilft uns, ein gemeinsames Bild der App zu entwickeln, bevor wir mit dem Coden starten.
-
----
-
-## 🧠 5. Reflexion des Tages
-
-Der heutige Tag war sehr produktiv und wichtig für die Grundlagen unseres Projekts. Wir haben:
-
-✅ Unsere Gruppe gebildet  
-✅ Uns auf eine Projektidee geeinigt  
-✅ Technische Voraussetzungen geschaffen  
-✅ Erste Entwürfe und Dokumentation erstellt
