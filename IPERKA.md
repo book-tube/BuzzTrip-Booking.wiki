@@ -616,6 +616,9 @@ Wir haben das Projekt an folgenden definierten Punkten überprüft:
 ![Screenshot 2025-06-27 111947](https://github.com/user-attachments/assets/5c826c1f-d444-4fe8-ab67-74adbfd96bb8)
 ![Screenshot 2025-06-27 112001](https://github.com/user-attachments/assets/71d6dd95-bac4-412a-9fdf-c3c1f261eb05)
 ![Screenshot 2025-06-27 112030](https://github.com/user-attachments/assets/d4b33172-8da0-42fb-a29a-4100c9f152e4)
+![Screenshot 2025-06-27 124738](https://github.com/user-attachments/assets/0ba1c8d3-1778-43aa-9510-85d39e19f0c0)
+![Screenshot 2025-06-27 124716](https://github.com/user-attachments/assets/99c32564-8465-4838-9656-f8061fbc237b)
+
 
 ## Zielerreichung
 
