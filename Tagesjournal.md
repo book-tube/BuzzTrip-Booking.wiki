@@ -82,3 +82,18 @@ Es wurde uns klar wie wichtig es ist schnell und effizient mit dem Team umzugehe
 ## 🔜 Was ist unser Plan für nächstes Mal?
 
 Unser Plan für den nächsten Arbeitstag ist es, die Aufgabenverteilung im Team zu klären, also festzulegen, wer welche technischen oder konzeptionellen Bereiche übernimmt. Außerdem möchten wir erste Designideen digital umsetzen, beispielsweise in Figma oder als Mockup, um ein klareres Bild der Benutzeroberfläche zu erhalten. Ein weiterer wichtiger Schritt ist der Beginn mit dem ERD, um die Datenbankstruktur zu planen. Zusätzlich wollen wir die Wiki-Struktur weiter ausbauen und insbesondere an der IPERKA-Dokumentation weiterarbeiten.
+
+
+---
+
+
+
+
+# 🗓️ Tagesdokumentation – 6.06.25  
+📍 Erste Skizzen/Details, ERD
+
+
+
+## Besprechung der ersten Designs
+
+Erste Designs wurden auf Figma erstellt mit einfachen Details. Wir haben uns auf basic Hauptfarben entschieden für weiss mit kleinen Details von blau. Die Pages wurden so geplant, dass alles übersichtlich und klar für den Nutzer ist. 
