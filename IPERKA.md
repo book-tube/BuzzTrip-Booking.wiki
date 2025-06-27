@@ -365,5 +365,128 @@ Wir orientieren uns an **IPERKA**, ergänzen aber agile Elemente:
 - schnelle Tests von Teilfunktionen
 - enge Kommunikation per Discord
 
+---
+
+# 🛠️ R – Realisieren
+
+## Umsetzungsschritte
+
+Wir haben das Projekt in mehrere Etappen realisiert, angelehnt an IPERKA und ergänzt durch agile Elemente:
+
+1. **Kickoff & Planung**  
+   - Durchführung eines gemeinsamen Kickoff-Meetings  
+   - Sammlung erster Ideen  
+   - Abstimmung der Aufgabenverteilung  
+   - Erstellung eines groben Zeitplans mit Meilensteinen
+
+2. **Mockups & Prototyping**  
+   - erste Skizzen auf Papier  
+   - Überarbeitung in Figma  
+   - mehrere Feedbackrunden mit Coaches und Lehrpersonen  
+   - Farben, Icons und Schriftart wurden von Skyscanner inspiriert  
+   - finale Wireframes zur Validierung im Team präsentiert
+
+3. **ERD & Datenmodell**  
+   - Tabellenstruktur mit Draw.io definiert  
+   - Beziehungen zwischen User, Booking, Flight und Passenger sauber modelliert  
+   - Expertenreview eingeholt und angepasst  
+   - berücksichtigt wurden z.B. Sitzplatzverfügbarkeit, Zahlungsstatus, Buchungsreferenzen
+
+4. **Projektsetup**  
+   - Github-Repository initialisiert  
+   - Branches für Featureentwicklung eingerichtet  
+   - Linting- und Prettier-Standards für sauberen Code eingeführt  
+   - Entwicklungsumgebungen in VS Code und IntelliJ konfiguriert
+
+5. **Frontend-Implementierung**  
+   - Start mit Create React App  
+   - Aufbau der Hauptseiten: Login, Flugliste, Buchung, Sitzplatzauswahl, Bestätigung  
+   - Responsive Design mit Flexbox  
+   - Zwischendurch grafische Verbesserungen (Icons, Farben, Buttons) laut Figma-Feedback  
+   - eigene Hooks zur Formularvalidierung entwickelt  
+   - später Authentifizierung und Token-Handling integriert  
+   - zahlreiche Commits dokumentieren den Fortschritt, u.a.:  
+     - `feat: integrate Firebase authentication and Firestore for user management and bookings`  
+     - `Enhance booking confirmation: add return flight ID and selected seats to BookingConfirmation`  
+     - `Implement authentication flow: add token handling in LogIn and FlightDetails components`
+
+6. **Backend-Implementierung**  
+   - Spring Boot Setup mit Gradle  
+   - User-Authentifizierung via JWT  
+   - Endpunkte für Buchungen, Passagiere und Flüge  
+   - Testdaten vorbereitet  
+   - jedoch mehrfache Build-Probleme (u.a. Systemumgebungsvariablen, Gradle-Wrapper)  
+   - trotz Unterstützung durch Coaches und Lehrpersonen konnte die lokale Ausführung auf Erë-blins Laptop nicht stabil sichergestellt werden  
+   - daher Entscheidung, als **Notfalllösung Firebase** einzusetzen, um das Frontend funktional zu zeigen
+
+7. **Firebase-Fallback**  
+   - Firestore als Realtime-Datenbank  
+   - Authentifizierung mit Firebase Auth  
+   - Integration über React-Firebase-Hooks  
+   - dadurch konnten Buchungsdaten gespeichert und Anmeldungen simuliert werden  
+   - im Github dokumentiert mit Commits wie  
+     - `feat: integrate Firebase authentication and Firestore for user management and bookings`  
+     - `new start` (Übergang auf Firebase)  
+
+---
+
+## Testing & Integration
+
+- manuelle Tests im Browser  
+- Postman für API-Tests genutzt  
+- Testaccounts in Firebase angelegt  
+- mehrfache Testbuchungen durchgeführt  
+- Validierung von Buchungsabläufen mit echten Nutzerszenarien  
+- responsives Verhalten mit Chrome Dev Tools geprüft
+
+---
+
+## Probleme & Herausforderungen
+
+- **Backend Build-Probleme**  
+  → verschiedene Java-/Gradle-Versionen führten zu Abhängigkeitenfehlern  
+  → Lösung: Umstieg auf Firebase als Fallback
+
+- **Versionskonflikte im Github**  
+  → mehrfach Merges erforderlich  
+  → Lösung: Cleanups, z.B. `Zwischenspeicherung vor Rebase` Commit
+
+- **Zeitdruck**  
+  → mehrere Features parallel bearbeitet  
+  → Lösung: Priorisierung, Daily-Checkins im Discord
+
+---
+
+## Ergebnisse
+
+✅ Frontend vollständig lauffähig mit Dummy-Daten  
+✅ Firebase erfolgreich integriert für Authentifizierung und Buchung  
+✅ Sitzplatzauswahl und Flugbuchung funktional  
+✅ Testbuchungen erfolgreich durchgeführt  
+✅ Präsentations- und Wiki-Dokumentation abgeschlossen  
+
+---
+
+## Projektdokumentation / Nachweise
+
+- Github-Commits lückenlos (z.B. `pls work`, `gh-pages`, `Zwischenspeicherung vor Rebase`)  
+- Figma-Designs und ERD im Wiki veröffentlicht  
+- Screenshots der Mockups und Buchungsübersicht vorhanden  
+- Tagesjournale dokumentiert
+
+---
+
+## Lessons Learned
+
+- Frühzeitiges Testen aller Tools ist entscheidend  
+- Backend-Probleme dürfen nicht zu spät entdeckt werden  
+- Firebase als Notfall-Backend kann Projekte retten  
+- IPERKA plus agile Elemente hat sich im Team bewährt  
+- Discord-Kommunikation hat viel Zeit gespart
+
+---
+
+
+
 
 
