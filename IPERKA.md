@@ -609,10 +609,9 @@ Wir haben das Projekt an folgenden definierten Punkten überprüft:
 
 **Finales Design**
 
-![Screenshot 2025-06-27 111844](https://github.com/user-attachments/assets/5a519064-c76e-4f7f-8fcc-022b4afe36d6)
-![Screenshot 2025-06-27 111830](https://github.com/user-attachments/assets/dc1b265b-7d49-4f1c-ac69-3ad619c3ef50)
 ![Screenshot 2025-06-27 111753](https://github.com/user-attachments/assets/d39e2476-14e5-4a75-a4c6-c512844a2272)
-![Screenshot 2025-06-27 123847](https://github.com/user-attachments/assets/69b80a5c-9254-4c06-8e14-b62e7dd8f38c)
+![Screenshot 2025-06-27 111830](https://github.com/user-attachments/assets/dc1b265b-7d49-4f1c-ac69-3ad619c3ef50)
+![Screenshot 2025-06-27 111844](https://github.com/user-attachments/assets/5a519064-c76e-4f7f-8fcc-022b4afe36d6)
 ![Screenshot 2025-06-27 112030](https://github.com/user-attachments/assets/d4b33172-8da0-42fb-a29a-4100c9f152e4)
 ![Screenshot 2025-06-27 112001](https://github.com/user-attachments/assets/71d6dd95-bac4-412a-9fdf-c3c1f261eb05)
 ![Screenshot 2025-06-27 111947](https://github.com/user-attachments/assets/5c826c1f-d444-4fe8-ab67-74adbfd96bb8)
