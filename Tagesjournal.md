@@ -96,4 +96,49 @@ Unser Plan für den nächsten Arbeitstag ist es, die Aufgabenverteilung im Team 
 
 ## Besprechung der ersten Designs
 
-Erste Designs wurden auf Figma erstellt mit einfachen Details. Wir haben uns auf basic Hauptfarben entschieden für weiss mit kleinen Details von blau. Die Pages wurden so geplant, dass alles übersichtlich und klar für den Nutzer ist. 
+Erste Designs wurden auf Figma erstellt mit einfachen Details. Wir haben uns auf basic Hauptfarben entschieden für weiss mit kleinen Details von blau. Die Pages wurden so geplant, dass alles übersichtlich und klar für den Nutzer ist. Die Seite soll angenehm für das Auge sein und ebenfalls sehr einfach und selbsterklärend zu bedienen. Das ERD sollte dafür dienen, dass Erë-blin perfekt das Backend anfangen kann zu implementieren.
+
+
+## 🎯 Was war unser Ziel für heute?
+
+- Erste genauen Designs für Frontend erstellen
+- ERD für das Backend, um genaue Infos zur Erstellung zu haben
+- Wiki Bearbeitung
+
+
+## 🔧 Was haben wir konkret gemacht?
+
+Wir bringen sowohl technisches Vorwissen als auch große Motivation mit in dieses Projekt. Wir wollten uns dementsprechend den anderen abheben und uns keine einfache Ziele setzen wie ein Firebase-Backend, AI Nutzung im Frontend oder ein Json-Backend. Die Besprechung verlief so, dass Erë-blin das Backend übernimmt, da er schon einige Projekte schon daran gearbeitet hat und immer tolle Ergebnisse erreichen konnte. Matteo übernimmt das Frontend, da er schon mehrere Monate an Wissen sammeln konnte und dieses sehr gut erledigen wird.
+
+Anfangs wollten wir zeiteffizient arbeiten, sodass wir wenig Zeit verlieren, indem Matteo die ganzen Designs für das Frontend erstellt und Erë-blin das ERD für das Backend. Jedoch früh haben wir gemerkt, dass wir beides zusammen besprechen müssen, da es sein kann, dass Matteo einige Attribute im Frontend will, was Erë-blin im Backend so aufbauen muss, dass es geht. Also haben wir uns zusammengesetzt und beide Dinge gemeinsam gelöst.
+
+Unsere Designs auf Blatt Papier:
+
+[Bild.png]
+[Bild.png]
+[Bild.png]
+
+
+Unsere Designs von ERD:
+
+[Bild.png]
+
+
+## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
+
+Wir haben eine ganze Lektion mit kaum Fortschritt gearbeitet, da wir die Planung falsch begonnen haben mit Erë-blin macht ERD und Matteo macht die Designs für Frontend. Diesen Fehler hätten wir uns sparen können.
+
+
+## 🛠️ Wie haben wir das Problem gelöst?
+
+Das Besprechen untereinander war ein riesen Vorteil, da wir nach kurzer Zeit gemerkt haben was wir genau falsch machen. So haben wir uns beide an einem PC gesetzt und die Designs für Backend und Frontend entwickelt.
+
+
+## 📚 Was haben wir heute gelernt oder mitgenommen?
+
+Untereinander zu sprechen und schnell Probleme zu melden ist ein riesen Vorteil und hilft uns somit effizient an Arbeiten voranzukommen. Auf Blatt Papier zu skizzieren ist für einige "komisch", doch für uns war es ein grosser Vorteil.
+
+
+## 🔜 Was ist unser Plan für nächstes Mal?
+
+Die Designs vom Frontend wurden sehr gut fertiggestellt. Leider hat es von der Zeit her nicht ganz gereicht, um das ERD zu 100% skizziert zu haben, deshalb ist das das erste was wir nächstes Mal machen. Nächsten Freitag sollte ebenfalls mit dem Code angefangen werden, da wir nicht mehr allzu viel Zeit haben.
