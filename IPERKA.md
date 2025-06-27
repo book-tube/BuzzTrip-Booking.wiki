@@ -133,6 +133,7 @@ graph TD
   User --> Frontend
   Frontend --> Backend
   Backend --> DB
+```
 
 ---
 
