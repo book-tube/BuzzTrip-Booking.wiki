@@ -574,6 +574,68 @@ Wir haben das Projekt an folgenden definierten Punkten überprüft:
 
 ---
 
+# 🏁 A – Auswerten
+
+## Zielerreichung
+
+Das Projektziel wurde grundsätzlich erreicht:  
+- Eine lauffähige Webapplikation zur Buchung von Business-Flügen wurde erstellt  
+- Sitzplatzauswahl, Zahlungssimulation und Buchungsübersicht sind funktionsfähig  
+- Frontend vollständig umgesetzt und ansprechend gestaltet  
+- Backend konzeptionell sauber, jedoch durch technische Probleme nicht lauffähig  
+- Notfalllösung mit Firebase ermöglicht trotzdem eine vollständige Endpräsentation  
+
+---
+
+## Projektergebnis im Vergleich zum Plan
+
+| Geplant                          | Tatsächlich umgesetzt                         |
+|----------------------------------|-----------------------------------------------|
+| Spring Boot Backend live         | Backend vorbereitet, lokal aber nicht stabil  |
+| React Frontend mit REST          | umgesetzt, an Firebase angebunden             |
+| MySQL                            | durch Firebase ersetzt                        |
+| 5 Testbuchungen                  | mindestens 5 durchgeführt                     |
+| Präsentation am 30.06.2025       | wird pünktlich erfolgen                       |
+
+---
+
+## Highlights
+
+- sehr gutes Zusammenspiel im Zweierteam  
+- modernes, responsives UI (inspiriert von Skyscanner)  
+- eigenständiges Problemlösen durch Wechsel zu Firebase  
+- Dokumentation sauber, nachvollziehbar und professionell im Wiki gepflegt  
+- hoher Lerneffekt im Bereich Frontend/Backend-Architektur  
+
+---
+
+## Verbesserungsmöglichkeiten
+
+- technisches Grundsetup (Java/Gradle) direkt am ersten Tag testen  
+- noch frühere End-to-End-Verbindung zwischen Frontend und Backend  
+- automatische Tests (Jest, Cypress) könnten in einem Folgeprojekt integriert werden  
+- Risikoanalyse gleich zu Beginn verschärfen  
+- bei Zeitknappheit weniger Features einplanen, dafür stabiler liefern
+
+---
+
+## Lessons Learned
+
+- Frontend und Backend müssen **sofort** integriert werden  
+- Backend-Setups (Gradle, Java) können sehr fehleranfällig sein  
+- Kommunikation im Discord hat sich extrem bewährt  
+- Pair Programming hat technische Blockaden schnell gelöst  
+- Mockups in Figma vorab erleichtern die Entwicklung erheblich  
+- ChatGPT als Copilot spart Zeit und hilft beim Debugging
+
+---
+
+## Fazit
+
+Wir haben trotz schwieriger Backend-Probleme ein **vollständig funktionales** und benutzerfreundliches Frontend samt Datenbank-Fallback erfolgreich präsentiert. Das Team hat alle IPERKA-Phasen sauber dokumentiert, reflektiert und im Github-Wiki bereitgestellt. Somit sind wir überzeugt, dass das Projekt praxisnah, innovativ und qualitativ hochwertig umgesetzt wurde.
+
+---
+
 
 
 
