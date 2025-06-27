@@ -47,7 +47,7 @@ Dadurch sammeln wir von Anfang an alle Infos zentral an einem Ort – ein gutes 
 
 ## 🎨 4. Designphase: Erste Mockups & Frontend-Überlegungen
 
-Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste Designs und UI-Ideen besprochen und visuell festgehalten. Tools wie **Figma** oder **Whimsical** wurden genutzt, um schnell Entwürfe zu skizzieren.
+Da das Frontend eine wichtige Rolle spielt, haben wir bereits erste Designs und UI-Ideen besprochen und visuell festgehalten. Tools wie **Figma** wurden genutzt, um schnell Entwürfe zu skizzieren.
 
 ### 📌 Erste Designüberlegungen:
 - Landing Page mit Flug-Suchfunktion
