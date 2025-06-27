@@ -386,6 +386,9 @@ Wir haben das Projekt in mehrere Etappen realisiert, angelehnt an IPERKA und erg
 ![IMG_20250627_121828](https://github.com/user-attachments/assets/36dbe690-744f-4f27-adad-bca0c04ba1c8)
 ![IMG_20250627_121818](https://github.com/user-attachments/assets/5d40e400-3198-4beb-9532-b3e6390d965b)
 ![IMG_20250627_121744](https://github.com/user-attachments/assets/4808d92f-31f9-4cea-90a4-13d6f39d6ce3)
+![IMG_20250627_121637](https://github.com/user-attachments/assets/3f53959f-025e-4a87-8f67-eca3d0aec9b2)
+![IMG_20250627_121704](https://github.com/user-attachments/assets/2c4e0d61-1ed3-4466-956a-091be22a2010)
+![IMG_20250627_121732](https://github.com/user-attachments/assets/588f2d0d-d078-4dd9-bf09-fef10364adbc)
 
    - erste Ideen für eine Backend-strucktur: 
 
