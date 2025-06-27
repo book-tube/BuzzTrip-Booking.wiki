@@ -46,7 +46,7 @@ Heute startete unser Projekt mit der Gruppenbildung. Ich arbeite gemeinsam mit M
 
 Wir haben gemeinsam besprochen, wie wir konkret vorgehen wollen und was genau unser Ziel ist.
 
- Wir haben die Idee Business-Trips mit den ersten Seiten besprochen und miteinander auf Blatt Papier gezeichnet. Das Repository wurde erfolgreich erstellt, und alle Teammitglieder konnten direkt hinzugefügt werden. Im Wiki konnten wir einen guten Fortschritt sammeln und die Idee "Buzztrip" beschreiben, die Designs erstellen und die Nutzung von Buzztrip beschrieben.
+Wir haben die Idee Business-Trips mit den ersten Seiten besprochen und miteinander auf Blatt Papier gezeichnet. Das Repository wurde erfolgreich erstellt, und alle Teammitglieder konnten direkt hinzugefügt werden. Im Wiki konnten wir einen guten Fortschritt sammeln und die Idee "Buzztrip" beschreiben, die Designs erstellen und die Nutzung von Buzztrip beschrieben.
 
 ---
 
@@ -108,7 +108,9 @@ Erste Designs wurden auf Figma erstellt mit einfachen Details. Wir haben uns auf
 
 ## 🔧 Was haben wir konkret gemacht?
 
-Wir bringen sowohl technisches Vorwissen als auch große Motivation mit in dieses Projekt. Wir wollten uns dementsprechend den anderen abheben und uns keine einfache Ziele setzen wie ein Firebase-Backend, AI Nutzung im Frontend oder ein Json-Backend. Die Besprechung verlief so, dass Erë-blin das Backend übernimmt, da er schon einige Projekte schon daran gearbeitet hat und immer tolle Ergebnisse erreichen konnte. Matteo übernimmt das Frontend, da er schon mehrere Monate an Wissen sammeln konnte und dieses sehr gut erledigen wird.
+Wir bringen sowohl technisches Vorwissen als auch große Motivation mit in dieses Projekt. Wir wollten uns bewwust von den anderen Gruppen abheben und auf einfache Lösungen wie ein Firebase-Backend, komplette AI Nutzung im Frontend oder ein Json-Backend. Schlussendlich wird an unserem Code ersichtlich wie wir gearbeitet haben. 
+
+Die Besprechung verlief so, dass Erë-blin das Backend übernimmt, da er schon einige Projekte schon daran gearbeitet hat und immer tolle Ergebnisse erreichen konnte. Matteo übernimmt das Frontend, da er schon mehrere Monate an Wissen sammeln konnte und dieses sehr gut erledigen wird.
 
 Anfangs wollten wir zeiteffizient arbeiten, sodass wir wenig Zeit verlieren, indem Matteo die ganzen Designs für das Frontend erstellt und Erë-blin das ERD für das Backend. Jedoch früh haben wir gemerkt, dass wir beides zusammen besprechen müssen, da es sein kann, dass Matteo einige Attribute im Frontend will, was Erë-blin im Backend so aufbauen muss, dass es geht. Also haben wir uns zusammengesetzt und beide Dinge gemeinsam gelöst.
 
@@ -142,3 +144,79 @@ Untereinander zu sprechen und schnell Probleme zu melden ist ein riesen Vorteil 
 ## 🔜 Was ist unser Plan für nächstes Mal?
 
 Die Designs vom Frontend wurden sehr gut fertiggestellt. Leider hat es von der Zeit her nicht ganz gereicht, um das ERD zu 100% skizziert zu haben, deshalb ist das das erste was wir nächstes Mal machen. Nächsten Freitag sollte ebenfalls mit dem Code angefangen werden, da wir nicht mehr allzu viel Zeit haben.
+
+
+# 🗓️ Tagesdokumentation – 6.06.25  
+📍 ERD, Frontend Start, Backend Start
+
+
+## Anfang von Programmieren
+
+Auf Draw.io haben wir das ERD gezeichnet, damit man mit dem Programmieren vom Backend arbeiten konnte. So konnte Erë-blin beginnen mit dem Backend und Matteo mit dem Frontend. 
+
+
+## 🎯 Was war unser Ziel für heute?
+
+- ERD erledigen
+- Backend anfangen mit ersten Entities
+- Frontend beginnen mit ersten Seiten
+
+
+## 🔧 Was haben wir konkret gemacht?
+
+Da wir letztes Mal gemeinsam das Frontend Mockup erstellt haben, haben wir uns beide wieder Zeit genommen das ERD zu erstellen. Auf einem Blatt Papier wurden wieder die Ersten Entitäten mit den ersten Attributen gezeichnet, sodass man eine Skizze hatte. Dann wurde das konkrete ERD auf Draw.io erstellt und ebenfalls von ChatGPT kontrolliert. So konnten wir dann anfangen mit den seperaten Aufträgen von Frontend und Backend. 
+
+Frontend:
+
+- Home Page (-> Mit Details wie Flugort usw.)
+- Tickets auswählen
+
+Backend:
+
+- User Entity (-> mit JWT-Token zur Authentifizierung (Signup, Signin) sowie Validierungen)
+- Adult Entity (-> Mit @OneToOne Verbindung)
+
+
+## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
+
+Wir hatten einige Probleme beim pushen und pullen am Anfang, sodass Erë-blin den Frontend Code nicht sehen konnte und Matteo den Backend Code. Wir haben besprochen wie wir das Problem lösen wollen.
+
+## 🛠️ Wie haben wir das Problem gelöst?
+
+Wir konnten sehr einfach mit ChatGPT das Problem lösen, den wir perfekt als Copilot genutzt haben, wie es auch in der Praxis erwartet wird. So konnten wir nun die Codes pushen und pullen
+
+## 📚 Was haben wir heute gelernt oder mitgenommen?
+
+Wir haben die Nutzung von ChatGPT effizient genutzt und konnten so perfekt unsere Probleme überwinden. Der Anfang vom programmieren lief bei beiden sehr gut und man konnte die Zeit sehr gut nutzen.
+
+## 🔜 Was ist unser Plan für nächstes Mal?
+
+Das Backend und das Frontend müssen zusammen arbeiten können, bevor irgendwelche Probleme passieren. Ebenfalls muss bis dann grundsätzlich das Backend und das Frontend fertig und testbar sein, da wir einige Aufgaben unter der Woche in der BMS haben.
+
+
+
+# 🗓️ Tagesdokumentation – 6.06.25  
+
+
+## Einige Probleme werden auftauchen & Fertigstellung von Buzztrip
+
+Wir haben probiert das ganze Projekt fertig zu stellen. Ist es gelungen?
+
+
+## 🎯 Was war unser Ziel für heute?
+
+- Backend fertig
+- Frontend fertig
+- Tagesjournale fertig
+
+(Grundsätzlich wollen wir alles fertig haben)
+
+
+## 🔧 Was haben wir konkret gemacht?
+
+Wir haben wie gewohnt weiter gemacht mit dem Frontend und dem Backend. Während der Arbeit haben wir gemerkt, dass die Verbindung vom Backend und dem Frontend noch nicht bereitsteht und sehr wichtig ist. Also haben wir das probiert, doch leider kam es zu einem grösseren Fehler. Trotz Bearbeitung von der Flugbuchung im Frontend und weiteren Entities wie Booking, Flight usw. konnten wir das Projekt nicht fertig stellen.
+
+
+## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
+
+Im Backend wurde Gradle und Java auf Erë-blin seinem PC nicht akzeptiert. Man hat sehr viel mit ChatGPT probiert und allerlei Dinge mit Systemvariabeln, Application.properie, build gradle usw. gearbeitet, doch leider wurde keine Lösung gefunden. Ebenfalls mit Hilfe von Lehrern, Coaches, Lehrmeister und erfahrenen Kollegen, konnte das Problem nicht gelöst werden. So standen wir in einem Dilemma wie wir doch noch eine herausragende Note bekommen werden. Das Backend wurde dann 
