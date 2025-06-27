@@ -441,7 +441,20 @@ Wir haben das Projekt in mehrere Etappen realisiert, angelehnt an IPERKA und erg
    - dadurch konnten Buchungsdaten gespeichert und Anmeldungen simuliert werden  
    - im Github dokumentiert mit Commits wie  
      - `feat: integrate Firebase authentication and Firestore for user management and bookings`  
-     - `new start` (Übergang auf Firebase)  
+     - `new start` (Übergang auf Firebase)
+
+**Firebase Implementierung:**
+
+Firestore-Authentifizierung
+![Screenshot 2025-06-27 123812](https://github.com/user-attachments/assets/dca49070-58ea-4305-9b6a-a20dee99878d)
+
+Firestore-Datenbank
+![Screenshot 2025-06-27 123828](https://github.com/user-attachments/assets/af2e65d1-94bc-4366-9b66-c3cf74a85900)
+
+Firestore-Regeln
+![Screenshot 2025-06-27 123847](https://github.com/user-attachments/assets/5aa0f4e6-341b-4442-ab20-6bc58a5a87ca)
+
+
 
 ---
 
