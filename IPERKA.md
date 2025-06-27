@@ -380,7 +380,24 @@ Wir haben das Projekt in mehrere Etappen realisiert, angelehnt an IPERKA und erg
    - Erstellung eines groben Zeitplans mit Meilensteinen
 
 2. **Mockups & Prototyping**  
-   - erste Skizzen auf Papier  
+   - erste Skizzen auf Papier:
+![IMG_20250627_121845](https://github.com/user-attachments/assets/3126b76f-6b8b-448a-b0fc-ae511bbcc
+![IMG_20250627_121838](https://github.com/user-attachments/assets/9f3d63f5-86da-4824-bb8a-5c8fb6632142)
+5bd)
+![IMG_20250627_121828](https://github.com/user-attachments/assets/36dbe690-744f-4f27-adad-bca0c04ba1c8)
+![IMG_20250627_121818](https://github.com/user-attachments/assets/5d40e400-3198-4beb-9532-b3e6390d965b)
+![IMG_20250627_121744](https://github.com/user-attachments/assets/4808d92f-31f9-4cea-90a4-1
+![IMG_20250627_121637](https://github.com/user-attachments/assets/db719719-694c-41e6-8747-032d06c739d0)
+3d6f39d6ce3)
+![IMG_20250627_121704](https://github.com/user-attachments/assets/80ab7e5f-3606-4ecd-9891-596544524ec9)
+![IMG_20250627_121732](https://github.com/user-attachments/assets/fe5fe0eb-788e-4623-86c0-0bcbd7db71ab)
+
+   - erste Ideen für eine Backend-strucktur: 
+
+![IMG_20250627_121756](https://github.com/user-attachments/assets/6a5bac90-a8af-4a8e-8fc1-6ed5bd02cd4b)
+![IMG_20250627_121808](https://github.com/user-attachments/assets/5de244c8-0a6f-4c71-8f4a-3a485826b144)
+
+
    - Überarbeitung in Figma  
    - mehrere Feedbackrunden mit Coaches und Lehrpersonen  
    - Farben, Icons und Schriftart wurden von Skyscanner inspiriert  
