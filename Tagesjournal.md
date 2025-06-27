@@ -16,6 +16,8 @@ Wir haben uns geeinigt, dass wir diese Fragen jeden Tag zusammen beantworten.
 ---
 
 
+
+
 # 🗓️ Tagesdokumentation – 30.05.25  
 📍 Kick-off, Teambildung, Planung & erste technische Schritte
 
@@ -26,11 +28,17 @@ Heute startete unser Projekt mit der Gruppenbildung. Ich arbeite gemeinsam mit M
 
 ---
 
+
+
+
 ## 🎯 Was war unser Ziel für heute?
 
 - Verständigung mit dem Partner
 - Github-Repository erstellen 
 - Ersten Pages in Wiki erstellen (Idee, Geplante Use-Cases, ...)
+
+---
+
 
 
 
@@ -40,20 +48,35 @@ Wir haben gemeinsam besprochen, wie wir konkret vorgehen wollen und was genau un
 
  Wir haben die Idee Business-Trips mit den ersten Seiten besprochen und miteinander auf Blatt Papier gezeichnet. Das Repository wurde erfolgreich erstellt, und alle Teammitglieder konnten direkt hinzugefügt werden. Im Wiki konnten wir einen guten Fortschritt sammeln und die Idee "Buzztrip" beschreiben, die Designs erstellen und die Nutzung von Buzztrip beschrieben.
 
+---
+
+
 
 ## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
 
 Da Erë-blin bisher wenig Erfahrung mit GitHub hatte, war die Bedienung anfangs nicht ganz klar und zurückhaltend. Schlussendlich galt das nicht als Nachteil, da alles schnell klar wurde.
+
+---
+
+
 
 
 ## 🛠️ Wie haben wir das Problem gelöst?
 
 Matteo hat mit Erë-blin Github besprochen und es wurde schnell verständlich und man konnte weiter arbeiten.
 
+---
+
+
+
 
 ## Was haben wir heute gelernt oder mitgenommen?
 
 Es wurde uns klar wie wichtig es ist schnell und effizient mit dem Team umzugehen. Wir wussten wie wir vorgehen sollten und was wir als ersten tun mussten. Als einer im zweier-Team ein Problem hatte, wurde schnell geholfen und nach vorne geschaut. Das ist die Bedeutung von Team-Geist und den Willen ein gutes Resultat zu erzielen.
+
+---
+
+
 
 
 ## Was ist unser Plan für nächstes Mal?
