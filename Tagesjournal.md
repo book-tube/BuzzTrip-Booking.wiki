@@ -123,8 +123,7 @@ Unsere Designs auf Blatt Papier:
 
 Unsere Designs von ERD:
 
-[Bild.png]
-
+![image](https://github.com/user-attachments/assets/dc84fbbe-5b4b-4ddf-bb21-2a7bf2432f44)
 
 ## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
 
