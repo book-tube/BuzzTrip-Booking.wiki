@@ -133,3 +133,126 @@ graph TD
   User --> Frontend
   Frontend --> Backend
   Backend --> DB
+
+# 📝 P – Planen
+
+---
+
+## Projektziele
+
+- Bereitstellung einer modernen, reaktionsschnellen Buchungsplattform für Geschäftsreisen
+- Registrierung und Login für Nutzer
+- Suche und Filterung von Flügen
+- Flugbuchung inklusive Sitzplatzauswahl
+- Durchführung einer fiktiven Zahlung
+- Benutzerfreundliche und intuitive Bedienung
+- Responsive Design für Desktop und Mobil
+- vollständige IPERKA-Dokumentation im Wiki
+- sauberer, wartbarer Code im Github
+- Endpräsentation bis zum 30.06.2025
+
+---
+
+## Aufgabenverteilung
+
+| Aufgabe                      | Zuständig            |
+|------------------------------|----------------------|
+| Mockups (Figma)              | Matteo               |
+| ERD und Datenmodellierung    | Erë-blin             |
+| Frontend-Implementierung     | Matteo               |
+| Backend-Implementierung      | Erë-blin             |
+| Authentifizierung (JWT)      | Erë-blin             |
+| API-Dokumentation            | Erë-blin             |
+| Tests                        | Beide                |
+| Tagesjournale & IPERKA       | Beide                |
+| Deployment                   | Matteo               |
+
+---
+
+## Meilensteine
+
+- **Woche 1**  
+  - Kickoff  
+  - Mockups in Figma  
+  - ERD im Draw.io  
+  - Setup Github-Repo
+
+- **Woche 2**  
+  - Frontend Grundstruktur  
+  - Backend Grundstruktur  
+  - Authentifizierung vorbereiten
+
+- **Woche 3**  
+  - Implementierung Flugsuche  
+  - Sitzplatzauswahl  
+  - Zahlungsmaske  
+  - API-Tests
+
+- **Woche 4**  
+  - Endabnahme  
+  - Feinschliff und Styling  
+  - Präsentation vorbereiten  
+  - Testing & Bugfixing
+
+---
+
+## Risiken
+
+- Backend-Build (Gradle) funktioniert nicht lokal  
+- Zeitdruck durch andere Module oder Prüfungen  
+- fehlende Abstimmung zwischen Frontend ↔ Backend  
+- Deployment-Probleme
+
+---
+
+## Massnahmen gegen Risiken
+
+- regelmässige Teammeetings  
+- sofortige Tests aller Schnittstellen  
+- Dokumentation sauber halten  
+- klare Commit-Namen und Branches  
+- bei Problemen schneller Wechsel auf ein Mock-Backend (Firebase)
+
+---
+
+## Ressourcenplanung
+
+- **Technologien**:  
+  - React (Frontend)  
+  - Spring Boot (Backend)  
+  - MySQL (Datenbank)  
+  - Github (Versionskontrolle)  
+  - Figma (Design)  
+  - Draw.io (ERD)  
+
+- **Hilfsmittel**:  
+  - ChatGPT als Copilot  
+  - Schulunterlagen  
+  - Tutorials / Dokus  
+  - Hilfe von Lehrpersonen und Coaches
+
+---
+
+## Qualitätsansprüche
+
+- saubere Architektur (Trennung Frontend/Backend)  
+- Code kommentiert und nachvollziehbar  
+- funktionales, benutzerfreundliches UI  
+- Tests durchgeführt (manuell und automatisiert)  
+- vollständige Wiki-Dokumentation  
+- klare Rollenverteilung im Team
+
+---
+
+## Erfolgskriterien
+
+- mindestens 5 Buchungen erfolgreich testbar  
+- Sitzplatzauswahl funktioniert ohne Fehler  
+- Zahlung (fiktiv) kann durchgeführt werden  
+- alle Funktionen stabil  
+- Feedback des Lehrers positiv  
+- Endpräsentation wird pünktlich geliefert
+
+---
+
+
