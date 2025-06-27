@@ -258,4 +258,40 @@ graph TD
 
 ---
 
+## Kommunikations- und Organisationsplan
+
+- **Wöchentliche Projektmeetings** zur Abstimmung (Freitag 9:00 Uhr)
+- **Tägliches Standup** im Discord-Chat zur schnellen Abstimmung
+- Konflikte werden gemeinsam gelöst, bei Unklarheiten entscheidet die Lehrperson
+- Code-Reviews gegenseitig vor jedem Merge im Github
+
+---
+
+## Technische Abnahmekriterien
+
+- Authentifizierung (JWT) lauffähig und getestet
+- Persistente Speicherung der Buchungen in MySQL
+- Frontend auf Desktop und Mobil ohne Darstellungsfehler
+- Sitzplatzauswahl vollständig klickbar
+- Zahlungssimulation ohne Fehler
+
+---
+
+## Projektmethodik
+
+Wir orientieren uns an IPERKA und ergänzen agile Elemente:
+- kurze Iterationen von 1 Woche
+- schnelles Testen mit fiktiven Buchungen
+- frühzeitiges Feedback durch Lehrpersonen
+
+---
+
+## Zeitpuffer
+
+- 1 Lektion in Woche 4 als Reserve
+- bei Blockaden: vorübergehender Einsatz eines Dummy-Backends
+- zusätzliche Testzeit bei Bedarf
+
+---
+
 
