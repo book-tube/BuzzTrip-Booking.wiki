@@ -146,7 +146,7 @@ Untereinander zu sprechen und schnell Probleme zu melden ist ein riesen Vorteil 
 Die Designs vom Frontend wurden sehr gut fertiggestellt. Leider hat es von der Zeit her nicht ganz gereicht, um das ERD zu 100% skizziert zu haben, deshalb ist das das erste was wir nächstes Mal machen. Nächsten Freitag sollte ebenfalls mit dem Code angefangen werden, da wir nicht mehr allzu viel Zeit haben.
 
 
-# 🗓️ Tagesdokumentation – 6.06.25  
+# 🗓️ Tagesdokumentation – 13.06.25  
 📍 ERD, Frontend Start, Backend Start
 
 
@@ -195,7 +195,7 @@ Das Backend und das Frontend müssen zusammen arbeiten können, bevor irgendwelc
 
 
 
-# 🗓️ Tagesdokumentation – 6.06.25  
+# 🗓️ Tagesdokumentation – 20.06.25  
 
 
 ## Einige Probleme werden auftauchen & Fertigstellung von Buzztrip
@@ -219,4 +219,29 @@ Wir haben wie gewohnt weiter gemacht mit dem Frontend und dem Backend. Während 
 
 ## ❗ Welche Probleme oder Herausforderungen sind aufgetreten?
 
-Im Backend wurde Gradle und Java auf Erë-blin seinem PC nicht akzeptiert. Man hat sehr viel mit ChatGPT probiert und allerlei Dinge mit Systemvariabeln, Application.properie, build gradle usw. gearbeitet, doch leider wurde keine Lösung gefunden. Ebenfalls mit Hilfe von Lehrern, Coaches, Lehrmeister und erfahrenen Kollegen, konnte das Problem nicht gelöst werden. So standen wir in einem Dilemma wie wir doch noch eine herausragende Note bekommen werden. Das Backend wurde dann 
+Im Backend wurde Gradle und Java auf Erë-blin seinem PC nicht akzeptiert. Somit konnte man das Backend mit:
+
+@SpringBootApplication
+@EnableJpaAuditing
+public class BackendApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(BackendApplication.class, args);
+    }
+}
+
+Man hat sehr viel mit ChatGPT probiert und allerlei Dinge wie mit Systemvariabeln, Application.properie, build gradle usw. gearbeitet, doch leider wurde keine Lösung gefunden. Ebenfalls mit Hilfe von Lehrern, Coaches, Lehrmeister und erfahrenen Kollegen konnte das Problem nicht gelöst werden. So standen wir in einem Dilemma wie wir doch noch eine herausragende Note bekommen werden. Das Backend wurde dann auch anhand von https://start.spring.io/ auf Erë-blin seinem PC und ebenfalls auf Matteo seinem PC. Leider gab es keine guten Nachrichten für uns und das Problem besteht noch. Wir haben uns extra nach der Schule noch eine Stunde zusammengesessen, um irgendwie diese Hürde zu überwinden.
+
+## 🛠️ Wie haben wir das Problem gelöst?
+
+Das Problem wurde nicht gelöst. Wir haben aber trotzdem probiert das ganze mit Firebase zu machen, sodass wir ein funktionierendes Frontend mit einem Backend haben.
+
+
+## 📚 Was haben wir heute gelernt oder mitgenommen?
+
+Wir hätten das Problem mit dem laufenden Backend von Anfang an anschauen sollen und ebenfalls besprechen sollen. Leider konnten wir es nicht frühzeitig anschauen und wir haben so ein riesiges Problem gehabt. Nächstes Mal müssen wir von Anfang an anschauen ob alles läuft und ebenfalls von Anfang an das Frontend mit dem Backend verbinden.
+
+
+# Kurzes Fazit
+
+Wir haben beide ein sehr professionelles und praxisnahes Projekt erstellt. Das Frontend wurde selber entwickelt und mit einem sehr professionellem Vorgehen. Das Backend beinhaltet Dinge, die man erst im 4. Lehrjahr anschaut und wurde ebenfalls selber programmiert. Schlussendlich ist alles herausragend gegangen, ausser dass man es nicht verbinden konnte. 
