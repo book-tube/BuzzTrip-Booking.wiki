@@ -595,7 +595,7 @@ Das Projektziel wurde grundsätzlich erreicht:
 | React Frontend mit REST          | umgesetzt, an Firebase angebunden             |
 | MySQL                            | durch Firebase ersetzt                        |
 | 5 Testbuchungen                  | mindestens 5 durchgeführt                     |
-| Präsentation am 30.06.2025       | wird pünktlich erfolgen                       |
+| Präsentation am 27.06.2025       | wird pünktlich erfolgen                       |
 
 ---
 
