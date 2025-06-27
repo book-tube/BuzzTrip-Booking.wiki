@@ -122,7 +122,7 @@ Dieses Projekt wird im Rahmen des Moduls **431 – Web-Projekt** nach Lehrplan I
 
 ---
 
-### Visualisierung (optional)
+### Visualisierung
 
 ```mermaid
 graph TD
